@@ -1,0 +1,1085 @@
+{"time": 0.0, "msg": "Start."}
+{"time": 0.0472, "msg": "Set up welcome stage."}
+{"time": 350.5606, "event": "Proceed clicked."}
+{"time": 350.6178, "msg": "Shut down welcome stage."}
+{"time": 350.6626, "event": "Consented.", "answer": "I consent to participate in the experiment"}
+{"time": 350.7058, "msg": "Set up screener stage."}
+{"time": 384.9685, "event": "Proceed clicked."}
+{"time": 385.0257, "msg": "Shut down screener stage."}
+{"time": 385.0706, "event": "Screened.", "answer": "I confirm that none of the above listed items applies to me."}
+{"time": 385.1145, "msg": "Set up intro_questionnaire stage."}
+{"time": 390.0521, "event": "Proceed clicked."}
+{"time": 390.0974, "msg": "Shut down intro_questionnaire stage."}
+{"time": 390.1424, "event": "Gender submitted.", "answer": "male"}
+{"time": 390.1859, "event": "Age submitted.", "answer": "18"}
+{"time": 390.2307, "msg": "Set up pattern1_familiarization_vis stage."}
+{"time": 418.353, "event": "Start clicked for pattern1_familiarization_vis."}
+{"time": 418.6089, "msg": "Start stimulus for pattern1_familiarization_vis."}
+{"time": 433.399, "msg": "Finished stimulus for pattern1_familiarization_vis."}
+{"time": 437.2001, "event": "Repeat clicked for pattern1_familiarization_vis."}
+{"time": 437.296, "msg": "Start stimulus for pattern1_familiarization_vis."}
+{"time": 451.4924, "msg": "Finished stimulus for pattern1_familiarization_vis."}
+{"time": 453.0298, "event": "Proceed clicked."}
+{"time": 453.074, "msg": "Shut down pattern1_familiarization_vis stage."}
+{"time": 453.1186, "msg": "Set up pattern1_practice_vis stage."}
+{"time": 478.3572, "event": "Start clicked for pattern1_practice_vis."}
+{"time": 478.5182, "msg": "Start stimulus for pattern1_practice_vis, repeat 0."}
+{"time": 479.512, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 479.9468, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 480.36, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 480.7645, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 481.2103, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 481.5127, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 481.9261, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 482.2328, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 482.7612, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 483.1443, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 483.4852, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 483.7795, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 484.128, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 484.4989, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 484.8292, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 485.159, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 485.5078, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 485.8454, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 486.1731, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 486.4823, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 486.8347, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 487.1438, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 487.4861, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 487.799, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 488.8375, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 489.1146, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 489.4134, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 489.8044, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 490.1454, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 490.4533, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 490.7822, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 491.0484, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 491.5976, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 492.0556, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 492.4811, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 492.7378, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 493.1315, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 493.465, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 494.4792, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 496.5264, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 498.9809, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 499.6375, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 500.0675, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 500.2508, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 502.2687, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 503.8724, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 504.3025, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 505.1146, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 507.9616, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 508.4399, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 508.6873, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 508.9051, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 510.853, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 511.0866, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 511.2962, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 513.1575, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 513.6449, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 514.3599, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 514.723, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 516.2738, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 516.6774, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 517.6077, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 518.0134, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 518.3552, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 518.6811, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 519.0421, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 519.4091, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 519.7991, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 520.2917, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 520.6812, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 522.3101, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 522.5109, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 526.6276, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 526.8442, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 527.135, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 527.4121, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 528.501, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 528.8116, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 529.1385, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 529.415, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 530.456, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 530.7978, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 531.0607, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 531.3354, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 531.6611, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 531.9352, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 532.1962, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 532.7181, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 532.9991, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 533.3131, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 535.1474, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 535.6808, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 535.8902, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 536.1036, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 536.2978, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 536.8509, "msg": "Space pressed in stage pattern1_practice_vis."}
+{"time": 538.6869, "msg": "Finished stimulus for pattern1_practice_vis."}
+{"time": 542.0498, "event": "Proceed clicked."}
+{"time": 542.0951, "msg": "Shut down pattern1_practice_vis stage."}
+{"time": 542.1394, "msg": "Set up pattern1_test_vis stage."}
+{"time": 560.0309, "event": "Start clicked for pattern1_test_vis."}
+{"time": 560.1913, "msg": "Start stimulus for pattern1_test_vis in condition 2."}
+{"time": 585.8616, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 586.6775, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 588.0525, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 589.518, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 590.8017, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 593.557, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 595.0199, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 596.3371, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 597.822, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 600.4054, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 604.6569, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 605.5802, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 606.5704, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 607.9551, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 610.3106, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 610.876, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 612.2042, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 613.0785, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 614.3034, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 615.7336, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 616.8782, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 618.094, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 622.397, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 622.8553, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 623.9534, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 624.7424, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 625.4147, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 628.068, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 628.3808, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 629.2995, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 630.2333, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 630.9232, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 631.8009, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 632.1866, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 632.7376, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 633.2315, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 633.4894, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 641.9994, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 643.2719, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 643.6217, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 644.1746, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 644.5492, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 645.041, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 645.3482, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 647.6074, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 648.0471, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 648.8463, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 650.9172, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 652.198, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 652.644, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 652.9833, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 653.8735, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 654.1678, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 654.627, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 655.7096, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 656.1747, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 656.8969, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 658.2005, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 659.5479, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 661.6821, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 662.1402, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 663.137, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 663.5975, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 664.2628, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 664.7139, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 664.8952, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 665.0725, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 665.3333, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 665.564, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 665.725, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 665.8634, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 666.2692, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 666.4645, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 666.6322, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 666.8137, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 666.9972, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 667.1631, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 667.3386, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 667.5159, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 667.6808, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 667.8308, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 667.9702, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 668.1363, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 668.2998, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 668.4643, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 668.6438, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 668.8228, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 669.0203, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 669.1997, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 669.3669, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 669.5481, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 669.7148, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 669.8765, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 670.0401, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 670.2481, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 670.4318, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 670.6125, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 670.7738, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 670.9207, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 671.0831, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 671.2487, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 671.394, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 671.5733, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 671.7398, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 671.9024, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 672.4832, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 672.9563, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 673.4829, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 673.8855, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 674.3098, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 674.7167, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 675.1072, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 675.517, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 675.8735, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 676.2347, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 687.7389, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 687.9296, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 688.0937, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 688.2571, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 688.4067, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 688.4561, "msg": "Finished stimulus for pattern1_test_vis."}
+{"time": 690.6393, "event": "Next clicked for pattern1_test_vis."}
+{"time": 690.6848, "msg": "Test condition changed to 1 in pattern1_test_vis."}
+{"time": 690.7295, "msg": "Set up pattern1_test_vis stage."}
+{"time": 717.7631, "event": "Start clicked for pattern1_test_vis."}
+{"time": 717.9227, "msg": "Start stimulus for pattern1_test_vis in condition 1."}
+{"time": 718.7275, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 719.5237, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 720.4673, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 720.8596, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 721.2519, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 721.6249, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 722.0013, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 722.3428, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 722.7344, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 723.1721, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 723.6185, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 733.7915, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 736.0481, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 752.0243, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 753.4611, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 753.8191, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 757.4077, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 761.2494, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 769.8919, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 773.6383, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 778.4896, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 783.3602, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 787.7527, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 792.6609, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 793.0448, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 793.4615, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 798.1973, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 798.7135, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 799.5306, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 799.8473, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 800.59, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 802.2595, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 806.934, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 811.043, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 813.1643, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 814.3436, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 815.9925, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 817.0538, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 818.5897, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 823.6291, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 827.1021, "msg": "Space pressed in stage pattern1_test_vis."}
+{"time": 846.199, "msg": "Finished stimulus for pattern1_test_vis."}
+{"time": 848.67, "event": "Proceed clicked."}
+{"time": 848.7155, "msg": "Shut down pattern1_test_vis stage."}
+{"time": 848.76, "msg": "Set up test_questionnaire stage."}
+{"time": 864.467, "event": "Proceed clicked."}
+{"time": 864.5251, "msg": "Shut down test_questionnaire stage."}
+{"time": 864.57, "event": "Likert submitted for pattern1_test_vis.", "answer": "5"}
+{"time": 864.6137, "event": "Non-center strategy submitted for pattern1_test_vis.", "answer": "blinking"}
+{"time": 864.6579, "msg": "Set up pattern1_familiarization_aud stage."}
+{"time": 894.4995, "event": "Start clicked for pattern1_familiarization_aud."}
+{"time": 894.7611, "msg": "Start stimulus for pattern1_familiarization_aud."}
+{"time": 907.7254, "msg": "Finished stimulus for pattern1_familiarization_aud."}
+{"time": 908.8953, "event": "Proceed clicked."}
+{"time": 908.9407, "msg": "Shut down pattern1_familiarization_aud stage."}
+{"time": 908.9854, "msg": "Set up pattern1_practice_aud stage."}
+{"time": 918.5086, "event": "Start clicked for pattern1_practice_aud."}
+{"time": 918.6554, "msg": "Start stimulus for pattern1_practice_aud, repeat 0."}
+{"time": 926.4594, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 929.2049, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 930.9978, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 933.8895, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 935.5637, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 937.6126, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 938.4926, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 940.5723, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 943.0585, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 946.0413, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 948.1199, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 950.5708, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 951.8364, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 955.2571, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 958.4016, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 961.0929, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 965.0167, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 965.3571, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 966.4435, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 967.6449, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 968.72, "msg": "Space pressed in stage pattern1_practice_aud."}
+{"time": 973.2294, "msg": "Finished stimulus for pattern1_practice_aud."}
+{"time": 976.5724, "event": "Proceed clicked."}
+{"time": 976.6177, "msg": "Shut down pattern1_practice_aud stage."}
+{"time": 976.6624, "msg": "Set up pattern1_test_aud stage."}
+{"time": 983.2999, "event": "Start clicked for pattern1_test_aud."}
+{"time": 983.4525, "msg": "Start stimulus for pattern1_test_aud in condition 2."}
+{"time": 1014.8029, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1017.1686, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1019.4801, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1035.0054, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1038.4619, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1044.2275, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1046.9714, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1050.808, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1055.8611, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1061.8611, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1062.109, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1062.4822, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1070.9479, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1071.7228, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1072.2253, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1072.7477, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1073.0814, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1073.4383, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1075.5923, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1077.6042, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1079.0824, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1081.168, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1087.3425, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1094.6201, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1100.5232, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1108.3358, "msg": "Finished stimulus for pattern1_test_aud."}
+{"time": 1110.663, "event": "Next clicked for pattern1_test_aud."}
+{"time": 1110.7128, "msg": "Test condition changed to 1 in pattern1_test_aud."}
+{"time": 1110.7576, "msg": "Set up pattern1_test_aud stage."}
+{"time": 1122.0176, "event": "Start clicked for pattern1_test_aud."}
+{"time": 1122.1707, "msg": "Start stimulus for pattern1_test_aud in condition 1."}
+{"time": 1134.8317, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1138.8559, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1146.8949, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1151.2949, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1155.4002, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1159.2861, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1162.0641, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1167.1028, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1169.9397, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1173.2882, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1176.8284, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1182.715, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1190.4464, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1195.2733, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1201.9447, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1204.5768, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1206.9236, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1213.0031, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1226.8609, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1230.7167, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1237.5834, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1239.3749, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1242.2074, "msg": "Space pressed in stage pattern1_test_aud."}
+{"time": 1247.054, "msg": "Finished stimulus for pattern1_test_aud."}
+{"time": 1248.7191, "event": "Proceed clicked."}
+{"time": 1248.7685, "msg": "Shut down pattern1_test_aud stage."}
+{"time": 1248.8131, "msg": "Set up test_questionnaire stage."}
+{"time": 1283.6465, "event": "Proceed clicked."}
+{"time": 1283.7047, "msg": "Shut down test_questionnaire stage."}
+{"time": 1283.749, "event": "Likert submitted for pattern1_test_aud.", "answer": "2"}
+{"time": 1283.7931, "event": "Non-center strategy submitted for pattern1_test_aud.", "answer": "listening to it as if its a beat"}
+{"time": 1283.838, "msg": "Set up pattern4_test_vis stage."}
+{"time": 1344.2023, "event": "Start clicked for pattern4_test_vis."}
+{"time": 1344.3559, "msg": "Start stimulus for pattern4_test_vis in condition 2."}
+{"time": 1366.7216, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1375.6459, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1381.8532, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1388.7149, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1398.6565, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1408.8885, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1414.3258, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1417.783, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1426.4852, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1434.1647, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1440.3019, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1440.6924, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1441.1394, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1449.7851, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1451.2762, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1457.5684, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1467.1957, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1472.6203, "msg": "Finished stimulus for pattern4_test_vis."}
+{"time": 1474.7372, "event": "Next clicked for pattern4_test_vis."}
+{"time": 1474.7826, "msg": "Test condition changed to 1 in pattern4_test_vis."}
+{"time": 1474.8269, "msg": "Set up pattern4_test_vis stage."}
+{"time": 1480.2933, "event": "Start clicked for pattern4_test_vis."}
+{"time": 1480.4413, "msg": "Start stimulus for pattern4_test_vis in condition 1."}
+{"time": 1499.4659, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1506.9277, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1511.6023, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1518.3191, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1523.9261, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1527.4895, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1537.314, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1543.8963, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1550.7218, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1557.8901, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1564.813, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1575.2096, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1577.2181, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1581.6295, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1584.9303, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1592.6347, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1601.7041, "msg": "Space pressed in stage pattern4_test_vis."}
+{"time": 1608.7191, "msg": "Finished stimulus for pattern4_test_vis."}
+{"time": 1611.964, "event": "Proceed clicked."}
+{"time": 1612.0094, "msg": "Shut down pattern4_test_vis stage."}
+{"time": 1612.054, "msg": "Set up test_questionnaire stage."}
+{"time": 1633.2953, "event": "Proceed clicked."}
+{"time": 1633.3532, "msg": "Shut down test_questionnaire stage."}
+{"time": 1633.3978, "event": "Likert submitted for pattern4_test_vis.", "answer": "2"}
+{"time": 1633.4421, "event": "Non-center strategy submitted for pattern4_test_vis.", "answer": "drawing in my mind"}
+{"time": 1633.4871, "msg": "Set up pattern3_test_vis stage."}
+{"time": 1708.4417, "event": "Start clicked for pattern3_test_vis."}
+{"time": 1708.5946, "msg": "Start stimulus for pattern3_test_vis in condition 1."}
+{"time": 1733.5341, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1737.2876, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1741.6195, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1746.1905, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1749.1911, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1754.7999, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1760.5432, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1764.2818, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1765.6512, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1770.2001, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1775.813, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1781.9514, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1788.8987, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1793.9226, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1795.9401, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1797.0923, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1799.6721, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1801.142, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1804.0851, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1809.1579, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1814.1637, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1820.1997, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1824.4675, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1828.1198, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1831.1375, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1831.6369, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1832.3951, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1833.0541, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1833.796, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1836.8617, "msg": "Finished stimulus for pattern3_test_vis."}
+{"time": 1838.9647, "event": "Next clicked for pattern3_test_vis."}
+{"time": 1839.0099, "msg": "Test condition changed to 2 in pattern3_test_vis."}
+{"time": 1839.0546, "msg": "Set up pattern3_test_vis stage."}
+{"time": 1893.6292, "event": "Start clicked for pattern3_test_vis."}
+{"time": 1893.7871, "msg": "Start stimulus for pattern3_test_vis in condition 2."}
+{"time": 1895.6228, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1908.837, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1913.4195, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1918.7384, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1927.1135, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1933.2737, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1951.2159, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1959.5913, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1968.5885, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1976.7993, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1984.3314, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1991.2699, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 1995.1177, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 2003.299, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 2007.0544, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 2013.5591, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 2017.3745, "msg": "Space pressed in stage pattern3_test_vis."}
+{"time": 2022.0486, "msg": "Finished stimulus for pattern3_test_vis."}
+{"time": 2024.6748, "event": "Proceed clicked."}
+{"time": 2024.7203, "msg": "Shut down pattern3_test_vis stage."}
+{"time": 2024.7651, "msg": "Set up test_questionnaire stage."}
+{"time": 2031.1908, "event": "Proceed clicked."}
+{"time": 2031.2406, "msg": "Shut down test_questionnaire stage."}
+{"time": 2031.2854, "event": "Likert submitted for pattern3_test_vis.", "answer": "1"}
+{"time": 2031.3291, "event": "Non-center strategy submitted for pattern3_test_vis.", "answer": ""}
+{"time": 2031.3742, "msg": "Set up pattern3_test_aud stage."}
+{"time": 2037.8998, "event": "Start clicked for pattern3_test_aud."}
+{"time": 2038.0531, "msg": "Start stimulus for pattern3_test_aud in condition 2."}
+{"time": 2055.936, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2060.575, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2063.2602, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2072.4859, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2080.2302, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2086.2509, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2090.185, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2095.5709, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2099.7167, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2105.9744, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2109.3151, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2116.8824, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2125.6588, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2127.1243, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2129.5736, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2138.2361, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2145.9903, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2149.8769, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2157.5004, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2162.936, "msg": "Finished stimulus for pattern3_test_aud."}
+{"time": 2164.5504, "event": "Next clicked for pattern3_test_aud."}
+{"time": 2164.5957, "msg": "Test condition changed to 1 in pattern3_test_aud."}
+{"time": 2164.6407, "msg": "Set up pattern3_test_aud stage."}
+{"time": 2167.6986, "event": "Start clicked for pattern3_test_aud."}
+{"time": 2167.8687, "msg": "Start stimulus for pattern3_test_aud in condition 1."}
+{"time": 2190.2569, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2193.6921, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2194.0499, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2196.7914, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2200.641, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2205.995, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2206.2753, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2208.0162, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2208.6018, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2233.4991, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2235.3045, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2240.1614, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2243.0091, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2247.1677, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2252.6664, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2260.7103, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2267.6818, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2268.866, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2278.1207, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2288.1519, "msg": "Space pressed in stage pattern3_test_aud."}
+{"time": 2292.7515, "msg": "Finished stimulus for pattern3_test_aud."}
+{"time": 2294.1521, "event": "Proceed clicked."}
+{"time": 2294.1974, "msg": "Shut down pattern3_test_aud stage."}
+{"time": 2294.2424, "msg": "Set up test_questionnaire stage."}
+{"time": 2306.3669, "event": "Proceed clicked."}
+{"time": 2306.4244, "msg": "Shut down test_questionnaire stage."}
+{"time": 2306.4692, "event": "Likert submitted for pattern3_test_aud.", "answer": "2"}
+{"time": 2306.5128, "event": "Non-center strategy submitted for pattern3_test_aud.", "answer": "hear it"}
+{"time": 2306.5576, "msg": "Set up pattern5_test_vis stage."}
+{"time": 2309.0251, "event": "Start clicked for pattern5_test_vis."}
+{"time": 2309.1671, "msg": "Start stimulus for pattern5_test_vis in condition 2."}
+{"time": 2323.2515, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2329.0937, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2345.3199, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2355.0923, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2362.5443, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2363.0063, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2363.4377, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2367.5359, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2372.828, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2375.7597, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2379.4205, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2382.6464, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2386.3493, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2388.6844, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2398.0281, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2401.9423, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2403.0803, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2403.5204, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2405.4721, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2409.1445, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2411.1777, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2413.7066, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2414.6354, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2426.228, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2429.75, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2433.2505, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2437.4487, "msg": "Finished stimulus for pattern5_test_vis."}
+{"time": 2439.6496, "event": "Next clicked for pattern5_test_vis."}
+{"time": 2439.6951, "msg": "Test condition changed to 1 in pattern5_test_vis."}
+{"time": 2439.7397, "msg": "Set up pattern5_test_vis stage."}
+{"time": 2521.0637, "event": "Start clicked for pattern5_test_vis."}
+{"time": 2521.2225, "msg": "Start stimulus for pattern5_test_vis in condition 1."}
+{"time": 2538.8838, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2544.0893, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2548.6248, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2551.9617, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2555.8705, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2557.6248, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2558.6021, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2560.2286, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2561.9982, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2563.0935, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2565.0659, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2567.965, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2570.5169, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2572.5164, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2575.251, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2578.0973, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2578.5183, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2579.9052, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2584.5622, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2585.6059, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2588.5061, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2589.2378, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2594.7981, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2595.4086, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2595.7814, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2603.2821, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2606.2626, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2612.27, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2615.9824, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2620.3354, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2625.1239, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2629.0575, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2629.9466, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2633.4061, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2638.0637, "msg": "Space pressed in stage pattern5_test_vis."}
+{"time": 2649.4954, "msg": "Finished stimulus for pattern5_test_vis."}
+{"time": 2652.1132, "event": "Proceed clicked."}
+{"time": 2652.1584, "msg": "Shut down pattern5_test_vis stage."}
+{"time": 2652.203, "msg": "Set up test_questionnaire stage."}
+{"time": 2668.0166, "event": "Proceed clicked."}
+{"time": 2668.074, "msg": "Shut down test_questionnaire stage."}
+{"time": 2668.119, "event": "Likert submitted for pattern5_test_vis.", "answer": "2"}
+{"time": 2668.1626, "event": "Non-center strategy submitted for pattern5_test_vis.", "answer": "look slightly away"}
+{"time": 2668.2071, "msg": "Set up pattern5_test_aud stage."}
+{"time": 2670.6949, "event": "Start clicked for pattern5_test_aud."}
+{"time": 2671.0692, "msg": "Start stimulus for pattern5_test_aud in condition 2."}
+{"time": 2693.859, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2699.7355, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2705.3544, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2710.3634, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2716.1676, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2723.4958, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2729.4373, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2732.803, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2737.4134, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2742.6394, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2746.9752, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2749.6242, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2752.699, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2754.2649, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2755.5671, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2757.6237, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2759.1279, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2764.6725, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2767.017, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2772.3045, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2787.9337, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2795.9443, "msg": "Finished stimulus for pattern5_test_aud."}
+{"time": 2807.0431, "event": "Next clicked for pattern5_test_aud."}
+{"time": 2807.0988, "msg": "Test condition changed to 1 in pattern5_test_aud."}
+{"time": 2807.1433, "msg": "Set up pattern5_test_aud stage."}
+{"time": 2809.1845, "event": "Start clicked for pattern5_test_aud."}
+{"time": 2809.5361, "msg": "Start stimulus for pattern5_test_aud in condition 1."}
+{"time": 2831.3733, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2835.1245, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2839.5388, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2848.764, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2860.0599, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2869.5077, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2870.5209, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2878.8525, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2882.2734, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2886.1239, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2892.0274, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2897.6659, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2906.5884, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2915.6862, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2931.9516, "msg": "Space pressed in stage pattern5_test_aud."}
+{"time": 2934.4123, "msg": "Finished stimulus for pattern5_test_aud."}
+{"time": 3013.6318, "event": "Proceed clicked."}
+{"time": 3013.6894, "msg": "Shut down pattern5_test_aud stage."}
+{"time": 3013.734, "msg": "Set up test_questionnaire stage."}
+{"time": 3060.0817, "event": "Proceed clicked."}
+{"time": 3060.1387, "msg": "Shut down test_questionnaire stage."}
+{"time": 3060.1834, "event": "Likert submitted for pattern5_test_aud.", "answer": "1"}
+{"time": 3060.2273, "event": "Non-center strategy submitted for pattern5_test_aud.", "answer": ""}
+{"time": 3060.2714, "msg": "Set up pattern2_test_vis stage."}
+{"time": 3168.8871, "event": "Start clicked for pattern2_test_vis."}
+{"time": 3169.0432, "msg": "Start stimulus for pattern2_test_vis in condition 1."}
+{"time": 3175.0296, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3181.1059, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3181.9369, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3183.3877, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3186.4178, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3190.2067, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3193.6873, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3197.1551, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3201.7286, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3205.3389, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3209.3605, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3212.0247, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3214.3932, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3214.7756, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3215.2655, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3215.7928, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3216.1764, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3216.5263, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3216.9137, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3217.21, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3217.5366, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3217.927, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3231.248, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3241.1537, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3246.6901, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3250.5475, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3257.5313, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3263.2603, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3263.645, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3266.748, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3267.4289, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3272.4116, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3279.4411, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3282.282, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3283.485, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3289.5206, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3297.3049, "msg": "Finished stimulus for pattern2_test_vis."}
+{"time": 3299.1969, "event": "Next clicked for pattern2_test_vis."}
+{"time": 3299.2425, "msg": "Test condition changed to 2 in pattern2_test_vis."}
+{"time": 3299.2871, "msg": "Set up pattern2_test_vis stage."}
+{"time": 3300.7079, "event": "Start clicked for pattern2_test_vis."}
+{"time": 3300.856, "msg": "Start stimulus for pattern2_test_vis in condition 2."}
+{"time": 3302.8868, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3303.2925, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3304.534, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3304.8764, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3305.2517, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3305.6267, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3305.9665, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3306.3438, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3306.6438, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3307.0106, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3307.357, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3307.661, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3308.0277, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3318.2338, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3327.435, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3331.7287, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3337.2737, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3339.1974, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3341.119, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3344.7283, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3377.508, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3384.6269, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3386.6907, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3395.3744, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3402.6348, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3414.3703, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3414.9676, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3415.3708, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3415.7515, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3416.1685, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3416.5482, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3416.9198, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3417.3452, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3417.7524, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3420.5119, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3423.3222, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3426.1555, "msg": "Space pressed in stage pattern2_test_vis."}
+{"time": 3429.1241, "msg": "Finished stimulus for pattern2_test_vis."}
+{"time": 3431.2058, "event": "Proceed clicked."}
+{"time": 3431.251, "msg": "Shut down pattern2_test_vis stage."}
+{"time": 3431.2954, "msg": "Set up test_questionnaire stage."}
+{"time": 3434.9054, "event": "Proceed clicked."}
+{"time": 3434.9488, "msg": "Shut down test_questionnaire stage."}
+{"time": 3434.9932, "event": "Likert submitted for pattern2_test_vis.", "answer": "4"}
+{"time": 3435.0374, "event": "Non-center strategy submitted for pattern2_test_vis.", "answer": ""}
+{"time": 3435.0807, "msg": "Set up pattern2_test_aud stage."}
+{"time": 3651.9369, "event": "Start clicked for pattern2_test_aud."}
+{"time": 3652.1392, "msg": "Start stimulus for pattern2_test_aud in condition 2."}
+{"time": 3667.847, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3669.2274, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3673.8761, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3677.3513, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3680.7969, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3687.9424, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3691.9567, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3697.4526, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3703.2266, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3710.1478, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3714.8224, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3716.112, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3717.4434, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3721.1468, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3722.6389, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3723.8346, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3726.6217, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3727.7448, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3728.7359, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3729.0106, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3735.2538, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3756.6619, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3768.4015, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3773.607, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3777.0211, "msg": "Finished stimulus for pattern2_test_aud."}
+{"time": 3781.227, "event": "Next clicked for pattern2_test_aud."}
+{"time": 3781.2765, "msg": "Test condition changed to 1 in pattern2_test_aud."}
+{"time": 3781.3212, "msg": "Set up pattern2_test_aud stage."}
+{"time": 3783.6068, "event": "Start clicked for pattern2_test_aud."}
+{"time": 3783.7975, "msg": "Start stimulus for pattern2_test_aud in condition 1."}
+{"time": 3797.924, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3799.2846, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3802.0059, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3812.3355, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3814.4522, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3815.5692, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3818.0115, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3820.6801, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3824.9075, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3839.1519, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3840.4711, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3846.4788, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3852.3737, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3862.8667, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3866.9634, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3874.3228, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3875.627, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3881.4868, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3883.6282, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3893.4883, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3896.46, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3899.5021, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3904.8589, "msg": "Space pressed in stage pattern2_test_aud."}
+{"time": 3908.6795, "msg": "Finished stimulus for pattern2_test_aud."}
+{"time": 3910.5782, "event": "Proceed clicked."}
+{"time": 3910.6237, "msg": "Shut down pattern2_test_aud stage."}
+{"time": 3910.6685, "msg": "Set up test_questionnaire stage."}
+{"time": 3913.2652, "event": "Proceed clicked."}
+{"time": 3913.3104, "msg": "Shut down test_questionnaire stage."}
+{"time": 3913.3549, "event": "Likert submitted for pattern2_test_aud.", "answer": "2"}
+{"time": 3913.3988, "event": "Non-center strategy submitted for pattern2_test_aud.", "answer": ""}
+{"time": 3913.4434, "msg": "Set up baseline1_practice_vis stage."}
+{"time": 3918.7691, "event": "Start clicked for baseline1_practice_vis."}
+{"time": 3918.9415, "msg": "Start stimulus for baseline1_practice_vis, repeat 0."}
+{"time": 3925.3359, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3931.0178, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3937.7848, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3943.6055, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3948.6697, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3953.7131, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3954.7116, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3955.2228, "msg": "Space pressed in stage baseline1_practice_vis."}
+{"time": 3958.5435, "msg": "Finished stimulus for baseline1_practice_vis."}
+{"time": 3961.0208, "event": "Proceed clicked."}
+{"time": 3961.0661, "msg": "Shut down baseline1_practice_vis stage."}
+{"time": 3961.1109, "msg": "Set up baseline1_test_vis stage."}
+{"time": 3963.6751, "event": "Start clicked for baseline1_test_vis."}
+{"time": 3963.8436, "msg": "Start stimulus for baseline1_test_vis in condition 1."}
+{"time": 3968.35, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3970.2292, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3972.8552, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3976.2636, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3978.7489, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3981.4493, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3985.5944, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3989.5405, "msg": "Space pressed in stage baseline1_test_vis."}
+{"time": 3991.4612, "msg": "Finished stimulus for baseline1_test_vis."}
+{"time": 3993.1331, "event": "Proceed clicked."}
+{"time": 3993.1783, "msg": "Shut down baseline1_test_vis stage."}
+{"time": 3993.2229, "msg": "Set up test_questionnaire stage."}
+{"time": 3995.0739, "event": "Proceed clicked."}
+{"time": 3995.1179, "msg": "Shut down test_questionnaire stage."}
+{"time": 3995.163, "event": "Likert submitted for baseline1_test_vis.", "answer": "1"}
+{"time": 3995.2064, "event": "Non-center strategy submitted for baseline1_test_vis.", "answer": ""}
+{"time": 3995.2511, "msg": "Set up baseline1_practice_aud stage."}
+{"time": 3998.0979, "event": "Start clicked for baseline1_practice_aud."}
+{"time": 3998.2392, "msg": "Start stimulus for baseline1_practice_aud, repeat 0."}
+{"time": 4005.3157, "msg": "Space pressed in stage baseline1_practice_aud."}
+{"time": 4010.8959, "msg": "Space pressed in stage baseline1_practice_aud."}
+{"time": 4015.9136, "msg": "Space pressed in stage baseline1_practice_aud."}
+{"time": 4022.8642, "msg": "Space pressed in stage baseline1_practice_aud."}
+{"time": 4033.1996, "msg": "Space pressed in stage baseline1_practice_aud."}
+{"time": 4037.3025, "msg": "Finished stimulus for baseline1_practice_aud."}
+{"time": 4039.3704, "event": "Proceed clicked."}
+{"time": 4039.416, "msg": "Shut down baseline1_practice_aud stage."}
+{"time": 4039.4607, "msg": "Set up baseline1_test_aud stage."}
+{"time": 4041.8641, "event": "Start clicked for baseline1_test_aud."}
+{"time": 4042.0104, "msg": "Start stimulus for baseline1_test_aud in condition 1."}
+{"time": 4045.9209, "msg": "Space pressed in stage baseline1_test_aud."}
+{"time": 4050.7162, "msg": "Space pressed in stage baseline1_test_aud."}
+{"time": 4055.6178, "msg": "Space pressed in stage baseline1_test_aud."}
+{"time": 4055.7626, "msg": "Space pressed in stage baseline1_test_aud."}
+{"time": 4058.5076, "msg": "Space pressed in stage baseline1_test_aud."}
+{"time": 4067.7584, "msg": "Space pressed in stage baseline1_test_aud."}
+{"time": 4069.3714, "msg": "Finished stimulus for baseline1_test_aud."}
+{"time": 4070.8291, "event": "Proceed clicked."}
+{"time": 4070.8741, "msg": "Shut down baseline1_test_aud stage."}
+{"time": 4070.9186, "msg": "Set up test_questionnaire stage."}
+{"time": 4074.2791, "event": "Proceed clicked."}
+{"time": 4074.3241, "msg": "Shut down test_questionnaire stage."}
+{"time": 4074.3684, "event": "Likert submitted for baseline1_test_aud.", "answer": "3"}
+{"time": 4074.4118, "event": "Non-center strategy submitted for baseline1_test_aud.", "answer": ""}
+{"time": 4074.4558, "msg": "Set up baseline2_practice_aud stage."}
+{"time": 4109.8292, "event": "Start clicked for baseline2_practice_aud."}
+{"time": 4110.0082, "msg": "Start stimulus for baseline2_practice_aud, repeat 0."}
+{"time": 4115.346, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4118.0668, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4120.4284, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4123.2436, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4125.4873, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4128.0562, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4130.2123, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4132.4559, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4135.2559, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4137.4935, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4139.6369, "msg": "Space pressed in stage baseline2_practice_aud."}
+{"time": 4142.3836, "msg": "Finished stimulus for baseline2_practice_aud."}
+{"time": 4144.474, "event": "Proceed clicked."}
+{"time": 4144.5234, "msg": "Shut down baseline2_practice_aud stage."}
+{"time": 4144.568, "msg": "Set up baseline2_test_aud stage."}
+{"time": 4148.0434, "event": "Start clicked for baseline2_test_aud."}
+{"time": 4148.2842, "msg": "Start stimulus for baseline2_test_aud in condition 3."}
+{"time": 4154.3998, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4156.5415, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4158.8304, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4161.5998, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4164.1628, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4166.8504, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4169.5247, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4172.4651, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4178.3087, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4180.9384, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4184.048, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4187.1378, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4189.5819, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4192.3437, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4194.1623, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4196.6864, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4198.9343, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4202.2236, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4204.9965, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4207.9067, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4211.2126, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4214.809, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4223.9196, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4226.7708, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4228.8906, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4230.8147, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4233.1173, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4235.6669, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4238.9688, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4241.4055, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4243.4617, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4246.3976, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4249.118, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4252.3348, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4255.1108, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4257.3926, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4261.0604, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4270.2542, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4273.9324, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4276.6795, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4279.8296, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4281.9556, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4284.9518, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4286.7805, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4290.1953, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4292.6691, "msg": "Finished stimulus for baseline2_test_aud."}
+{"time": 4294.3446, "event": "Next clicked for baseline2_test_aud."}
+{"time": 4294.3899, "msg": "Test condition changed to 1 in baseline2_test_aud."}
+{"time": 4294.4349, "msg": "Set up baseline2_test_aud stage."}
+{"time": 4297.371, "event": "Start clicked for baseline2_test_aud."}
+{"time": 4297.634, "msg": "Start stimulus for baseline2_test_aud in condition 1."}
+{"time": 4302.5239, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4305.4875, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4308.4702, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4310.5482, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4312.7988, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4314.543, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4316.9331, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4318.889, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4322.1615, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4338.0674, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4340.1781, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4342.4748, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4345.2421, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4347.6723, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4350.3, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4352.8231, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4355.6835, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4366.5508, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4369.7062, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4372.4749, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4375.2197, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4378.0503, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4381.264, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4384.1005, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4392.4982, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4395.6744, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4399.2344, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4402.872, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4408.0476, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4410.8487, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4416.708, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4419.2084, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4421.7735, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4424.8825, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4427.7281, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4430.4261, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4454.4922, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4456.294, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4473.9687, "msg": "Finished stimulus for baseline2_test_aud."}
+{"time": 4475.9596, "event": "Next clicked for baseline2_test_aud."}
+{"time": 4476.0051, "msg": "Test condition changed to 2 in baseline2_test_aud."}
+{"time": 4476.0498, "msg": "Set up baseline2_test_aud stage."}
+{"time": 4478.8561, "event": "Start clicked for baseline2_test_aud."}
+{"time": 4479.0934, "msg": "Start stimulus for baseline2_test_aud in condition 2."}
+{"time": 4484.761, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4487.1658, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4489.5857, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4492.4331, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4495.0942, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4497.6522, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4500.2741, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4503.9691, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4508.1534, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4514.3711, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4516.2293, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4520.073, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4523.5139, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4525.2106, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4528.0479, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4530.853, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4534.7372, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4541.9932, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4547.5303, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4552.1357, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4556.9302, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4559.4731, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4562.0222, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4564.8007, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4584.7375, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4587.91, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4592.655, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4596.2616, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4599.0912, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4602.1557, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4605.1586, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4607.9854, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4612.7141, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4613.9106, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4615.9878, "msg": "Space pressed in stage baseline2_test_aud."}
+{"time": 4623.4783, "msg": "Finished stimulus for baseline2_test_aud."}
+{"time": 4630.5239, "event": "Proceed clicked."}
+{"time": 4630.5694, "msg": "Shut down baseline2_test_aud stage."}
+{"time": 4630.6141, "msg": "Set up test_questionnaire stage."}
+{"time": 4633.25, "event": "Proceed clicked."}
+{"time": 4633.2956, "msg": "Shut down test_questionnaire stage."}
+{"time": 4633.3405, "event": "Likert submitted for baseline2_test_aud.", "answer": "1"}
+{"time": 4633.3843, "event": "Non-center strategy submitted for baseline2_test_aud.", "answer": ""}
+{"time": 4633.4293, "msg": "Set up outro_questionnaire stage."}
+{"time": 4715.9849, "event": "Proceed clicked."}
+{"time": 4716.0424, "msg": "Shut down outro_questionnaire stage."}
+{"time": 4716.0872, "event": "Instructions clear submitted.", "answer": "yes"}
+{"time": 4716.1315, "event": "Auditory patterns description submitted.", "answer": "it was repeating but its okay"}
+{"time": 4716.1762, "event": "Visual patterns description submitted.", "answer": "yes, cant describe"}
+{"time": 4716.2209, "event": "Strategy submitted.", "answer": "not really focusing helped"}
+{"time": 4716.2658, "msg": "Set up thanks stage."}
+{"time": 4718.471, "msg": "Data successfully exported."}
+{"time": 4718.4968, "msg": "End."}
