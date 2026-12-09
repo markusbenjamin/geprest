@@ -1,0 +1,397 @@
+{
+  "space_presses": {
+    "pattern1_practice_aud": {
+      "repeat_0": [
+        1.5399,
+        8.4785,
+        10.2226,
+        11.4733,
+        13.0706,
+        16.4016,
+        17.9901,
+        19.2045,
+        20.4146,
+        21.5504,
+        22.7682,
+        23.9659,
+        25.3776,
+        26.4927,
+        27.9053,
+        28.8969,
+        30.0286,
+        31.3681,
+        32.637,
+        34.12,
+        35.4798,
+        36.3375,
+        37.5777,
+        38.1815,
+        40.3624,
+        41.5489,
+        42.8828,
+        42.9797,
+        44.0511,
+        45.3591,
+        46.959,
+        47.8674,
+        48.9543,
+        49.4598,
+        50.8886,
+        52.3336,
+        53.7305
+      ]
+    },
+    "pattern1_test_aud": {
+      "1": [
+        2.0219,
+        3.6069,
+        5.8028,
+        5.9184,
+        7.6796,
+        12.7393,
+        13.5511,
+        14.645,
+        15.8625,
+        17.3452,
+        18.4802,
+        23.0284,
+        24.2485,
+        25.6236,
+        26.6915,
+        28.2051,
+        29.3447,
+        30.6011,
+        31.6558,
+        32.6859,
+        33.8252,
+        35.0496,
+        41.3103,
+        42.2521,
+        43.4899,
+        44.6024,
+        45.7695,
+        56.8283,
+        61.7866,
+        65.39,
+        82.1975,
+        85.8295,
+        93.1482,
+        94.7231,
+        112.8979
+      ],
+      "2": [
+        20.3303,
+        22.9055,
+        30.6659,
+        41.6048,
+        53.5262,
+        63.0156,
+        65.4828,
+        110.663,
+        122.3222
+      ]
+    },
+    "pattern1_practice_vis": {
+      "repeat_0": [
+        3.679,
+        6.0215,
+        11.1419,
+        20.8291,
+        23.9855,
+        29.705,
+        36.1766,
+        49.7729,
+        56.7154
+      ]
+    },
+    "pattern1_test_vis": {
+      "2": [
+        29.1289,
+        57.244,
+        103.4566
+      ],
+      "1": [
+        20.8631,
+        20.9447,
+        37.7528,
+        53.8374,
+        64.9658,
+        78.3183,
+        86.9938,
+        104.028,
+        110.5976
+      ]
+    },
+    "pattern4_test_vis": {
+      "2": [
+        41.5578,
+        46.674,
+        49.4272,
+        66.9887,
+        92.9947,
+        115.6856
+      ],
+      "1": [
+        11.331,
+        23.2416,
+        33.4368,
+        54.7634,
+        57.2706,
+        70.7735,
+        77.7743,
+        106.2032,
+        120.3019
+      ]
+    },
+    "pattern2_test_aud": {
+      "1": [
+        12.0549,
+        16.8259,
+        26.4233,
+        29.5536,
+        40.604,
+        55.2085,
+        90.9309,
+        96.4522,
+        121.7747
+      ],
+      "2": [
+        31.0632,
+        47.4505,
+        61.2705,
+        73.099,
+        76.3833,
+        88.0611,
+        95.7532,
+        97.8372,
+        104.2538
+      ]
+    },
+    "pattern2_test_vis": {
+      "2": [
+        58.6216,
+        65.5821,
+        69.0717,
+        72.2898,
+        76.5066,
+        80.6084,
+        81.9218,
+        85.1832,
+        94.0221,
+        102.5977,
+        118.8572,
+        121.5531,
+        123.5399,
+        123.6883,
+        123.842,
+        124.0057
+      ],
+      "1": [
+        50.3676,
+        58.7106,
+        60.6743,
+        62.5744,
+        85.9327,
+        102.2057,
+        105.7214,
+        109.6903,
+        125.7983,
+        127.5706
+      ]
+    },
+    "pattern3_test_aud": {
+      "2": [
+        16.6827,
+        33.5007,
+        40.179,
+        61.9395,
+        74.8367,
+        76.0595,
+        97.5844,
+        102.6127,
+        105.2528
+      ],
+      "1": [
+        15.3695,
+        27.4442,
+        41.372,
+        50.3427,
+        91.8326,
+        95.9818,
+        105.5931
+      ]
+    },
+    "pattern3_test_vis": {
+      "2": [
+        8.6143,
+        23.7378,
+        49.654,
+        65.8369,
+        71.4597,
+        88.6509,
+        111.9665,
+        117.5362,
+        125.2769
+      ],
+      "1": [
+        14.3005,
+        15.9157,
+        37.655,
+        59.4702,
+        62.6126,
+        63.7601,
+        69.9663,
+        79.6664,
+        86.641
+      ]
+    },
+    "pattern5_test_aud": {
+      "1": [
+        63.8032,
+        69.2305,
+        78.9776,
+        117.6543
+      ],
+      "2": [
+        17.1977,
+        25.4373,
+        47.4412,
+        58.5127,
+        73.259,
+        83.7854,
+        86.495,
+        100.3451
+      ]
+    },
+    "pattern5_test_vis": {
+      "1": [
+        9.4114,
+        27.2207,
+        47.3141,
+        60.2189,
+        93.0133,
+        113.1368
+      ],
+      "2": [
+        52.4283,
+        57.4042,
+        75.5164,
+        101.2413,
+        110.5006,
+        116.9688
+      ]
+    },
+    "baseline1_practice_aud": {
+      "repeat_0": [
+        7.1288,
+        12.671,
+        17.634,
+        24.4476,
+        35.4013
+      ]
+    },
+    "baseline1_test_aud": {
+      "1": [
+        20.9221
+      ]
+    },
+    "baseline1_practice_vis": {
+      "repeat_0": [
+        6.1872,
+        12.134,
+        18.7474,
+        23.6763,
+        28.5284
+      ]
+    },
+    "baseline1_test_vis": {
+      "1": [
+        16.2425
+      ]
+    },
+    "baseline2_practice_aud": {
+      "repeat_0": [
+        8.1247,
+        10.5768,
+        13.4332,
+        15.3647,
+        17.2026,
+        20.0938,
+        22.5209,
+        27.3457,
+        29.903
+      ]
+    },
+    "baseline2_test_aud": {
+      "2": [
+        17.7739,
+        28.7716,
+        44.4486,
+        50.2234,
+        52.8375,
+        58.1552,
+        70.0141,
+        75.0805,
+        87.5472,
+        131.3828,
+        139.9233
+      ],
+      "3": [
+        30.8877,
+        82.852,
+        111.9848,
+        126.7782,
+        143.8063
+      ],
+      "1": [
+        39.338,
+        70.8116,
+        91.7017,
+        106.6895,
+        122.7921,
+        139.2602,
+        157.9506,
+        163.874
+      ]
+    }
+  },
+  "repeat_num": {
+    "pattern1_familiarization_aud": 0,
+    "pattern1_practice_aud": 0,
+    "pattern1_familiarization_vis": 1,
+    "pattern1_practice_vis": 0,
+    "baseline1_practice_aud": 0,
+    "baseline1_practice_vis": 0,
+    "baseline2_practice_aud": 0
+  },
+  "gender": "male",
+  "age": "18",
+  "likert_pattern1_test_aud": "2",
+  "non_center_strategy_pattern1_test_aud": "I just zoned out and listened",
+  "likert_pattern1_test_vis": "3",
+  "non_center_strategy_pattern1_test_vis": "",
+  "likert_pattern4_test_vis": "5",
+  "non_center_strategy_pattern4_test_vis": "",
+  "likert_pattern2_test_aud": "3",
+  "non_center_strategy_pattern2_test_aud": "",
+  "likert_pattern2_test_vis": "4",
+  "non_center_strategy_pattern2_test_vis": "",
+  "likert_pattern3_test_aud": "4",
+  "non_center_strategy_pattern3_test_aud": "",
+  "likert_pattern3_test_vis": "5",
+  "non_center_strategy_pattern3_test_vis": "",
+  "likert_pattern5_test_aud": "4",
+  "non_center_strategy_pattern5_test_aud": "",
+  "likert_pattern5_test_vis": "5",
+  "non_center_strategy_pattern5_test_vis": "",
+  "likert_baseline1_test_aud": "3",
+  "non_center_strategy_baseline1_test_aud": "",
+  "likert_baseline1_test_vis": "2",
+  "non_center_strategy_baseline1_test_vis": "",
+  "likert_baseline2_test_aud": "4",
+  "non_center_strategy_baseline2_test_aud": "",
+  "instructions_clear": "yes",
+  "auditory_patterns_notice": "i found a rythm in some of the audios but a bit later the rythm dissapeared",
+  "visual_patterns_notice": "one test had a tringle pattern and in the other test, the circles were going up",
+  "strategy": "I tried to get the rythm. By the circles i tried to look for a pattern but it was too fast so i just tried to locate the bigger pauses by the rythm"
+}
