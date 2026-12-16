@@ -1,0 +1,8 @@
+{"time": 0.0, "msg": "Start."}
+{"time": 0.0595, "msg": "Set up welcome stage."}
+{"time": 11.053, "event": "Proceed clicked."}
+{"time": 11.1093, "msg": "Shut down welcome stage."}
+{"time": 11.1544, "event": "Consented.", "answer": "I consent to participate in the experiment"}
+{"time": 11.1995, "msg": "Set up screener stage."}
+{"time": 13.9307, "msg": "Data successfully exported."}
+{"time": 13.9674, "msg": "User interrupt."}
